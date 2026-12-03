@@ -32,6 +32,15 @@ footer{
     border-radius: .5em;
 }
 
+#videoBG{
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -1;
+}
+
 h2{
     font-size: 1.6em;
 }

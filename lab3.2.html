@@ -3,9 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Labb 3.2</title>
+    <style>
+        p{
+            color: white;
+        }
+        h1{
+            color: white;
+        }
+        nav ul li a, a{
+            color: white;
+        }
+    </style>
 </head>
+
 <body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Laboration 3.1</a></li>
+                <li><a href="lab3.2.html">Laboration 3.2</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        
+        <video autoplay muted loop id="videoBG"
+         src="video/VideoBG.mp4" type="video/mp4">
+        </video>
+
+        <h1>Videobakgrund</h1>
+
+        <p>Denna videobakgrund har filmats med en iPhone SE 2020 som i den första delen av laborationen. Filmklippet redigerades och komprimerades i iMovie från 134 MB till 3,8 MB.</p>
+        <p>För att skapa själva videobakgrunden använde mig av en artikel från <a href="https://www.w3schools.com/howto/howto_css_fullscreen_video.asp" target="_blank">W3Schools</a> som grund. Videon infogades med video-elementet med attributen: autoplay, muted och loop. Själva källan/src länkar till videofilen i en separat mapp "/video" och type är "video/mp4".</p>
+        <p>Själva videon täcker hela bakgrunden (med CSS) med max width: 100% och max height: 100%. Sedan så är position fixed och z-index:-1 så att den alltid håller sig längst bak. På detta sätt så kan andra element ligga över/framför själva videobakgrunden.</p>
+
+
+    </main>
+    <footer>
+        <p>Skapad av Gabriel Hamilton 2026</p>
+    </footer>
     
 </body>
 </html>
